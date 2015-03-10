@@ -5,3 +5,7 @@ Welcome to the BookMarks wiki!
 2. snapchat - https://github.com/Snapchat
 
 3. serenity - https://github.com/serenity-bdd
+
+4. Appium - https://github.com/appium
+
+5. Selenium - https://github.com/SeleniumHQ
