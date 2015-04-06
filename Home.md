@@ -9,3 +9,5 @@ Welcome to the BookMarks wiki!
 4. Appium - https://github.com/appium
 
 5. Selenium - https://github.com/SeleniumHQ
+
+6. Spotify - https://github.com/spotify?utf8=✓&query=web
