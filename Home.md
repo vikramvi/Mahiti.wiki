@@ -11,3 +11,9 @@ Welcome to the BookMarks wiki!
 5. Selenium - https://github.com/SeleniumHQ
 
 6. Spotify - https://github.com/spotify?utf8=✓&query=web
+
+7. headless WebKit scriptable with JavaScript -  https://github.com/ariya/phantomjs 
+
+8. Cucumber - https://github.com/cucumber/cucumber 
+
+9. Capybara - https://github.com/jnicklas/capybara
