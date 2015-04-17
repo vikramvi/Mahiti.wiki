@@ -17,3 +17,9 @@ Welcome to the BookMarks wiki!
 8. Cucumber - https://github.com/cucumber/cucumber 
 
 9. Capybara - https://github.com/jnicklas/capybara
+
+10. Curated list of awesome test automation frameworks etc.. -  https://github.com/atinfo/awesome-test-automation
+    https://github.com/atinfo
+
+
+
