@@ -10,6 +10,8 @@ Welcome to the BookMarks wiki!
 
 5. Selenium - https://github.com/SeleniumHQ
 
+------------------------
+
 6. Spotify - https://github.com/spotify?utf8=✓&query=web
 
 7. headless WebKit scriptable with JavaScript -  https://github.com/ariya/phantomjs 
@@ -21,8 +23,15 @@ Welcome to the BookMarks wiki!
 10. Curated list of awesome test automation frameworks etc.. -  https://github.com/atinfo/awesome-test-automation
 https://github.com/atinfo
 
+------------------------
+
 11. API Testing - https://github.com/dareid/chakram 
     http://www.ministryoftesting.com/2015/04/restful-api-testing-with-chakram/  
     RESTful API Testing with Chakram
 
 
+12. Resources - http://www.ministryoftesting.com/resources/
+
+
+
+------------------------
