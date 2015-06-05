@@ -29,8 +29,9 @@ https://github.com/atinfo
     http://www.ministryoftesting.com/2015/04/restful-api-testing-with-chakram/  
     RESTful API Testing with Chakram
 
-
 12. Resources - http://www.ministryoftesting.com/resources/
+
+13. Blazemeter - https://github.com/Blazemeter ( Load , Performance Testing )
 
 
 
