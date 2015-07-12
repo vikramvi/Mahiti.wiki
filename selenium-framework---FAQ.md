@@ -1,1 +1,0 @@
- How Serenity framework works
