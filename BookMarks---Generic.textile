@@ -55,3 +55,4 @@ https://github.com/atinfo
 
 22. SalesforceIQ - https://github.com/relateiq
 
+23. Amazon Web Services Labs - https://github.com/awslabs
