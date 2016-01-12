@@ -60,3 +60,9 @@ https://github.com/atinfo
 24. Allure Test Report Framework - https://github.com/allure-framework
 
 25. CockroachDB - https://github.com/cockroachdb
+
+-----------------------
+
+26. RightScale Engineering - https://github.com/rightscale
+    http://eng.rightscale.com/ - Engineering Blogs MUST Refer
+
