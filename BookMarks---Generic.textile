@@ -66,3 +66,4 @@ https://github.com/atinfo
 26. RightScale Engineering - https://github.com/rightscale
     http://eng.rightscale.com/ - Engineering Blogs MUST Refer
 
+27. Hackathon Hackers - https://github.com/HackathonHackers
