@@ -6,6 +6,12 @@ Project Name - Purpose
 
 3. phamtomjs - https://github.com/ariya/phantomjs
 
+4. BrowserStack - https://github.com/browserstack
+
+5. Sauce Labs - https://github.com/saucelabs
+
+-------------------
+
 
 1. https://github.com/vorburger/webdriver-reporting   --- REPORTING / REPORT GENERATION / LOGGING / SCREEN SHOT ETC
 
