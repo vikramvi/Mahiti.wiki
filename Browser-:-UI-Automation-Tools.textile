@@ -14,6 +14,10 @@ Project Name - Purpose
 
 6. Mocha Test Framework for JavaScript – https://github.com/mochajs ( https://mochajs.org/ )
 
+7. Capybara - https://github.com/jnicklas/capybara
+
+8. Galen Framework - https://github.com/galenframework
+
 
 
 -------------------
