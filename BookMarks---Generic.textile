@@ -34,8 +34,6 @@ https://github.com/atinfo
 
 ------------------------
 
-16. Learn Co- Students - https://github.com/learn-co-students
-
 17. Selenium WebDriver in Practice - https://github.com/selenium-webdriver-in-practice
 
 18. Selenium Cucumber - https://github.com/selenium-cucumber
