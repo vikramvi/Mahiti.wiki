@@ -31,7 +31,6 @@ https://github.com/atinfo
 
 14. Browerstack - https://github.com/browserstack
 
-15. Facebook   - https://github.com/facebook
 
 ------------------------
 
