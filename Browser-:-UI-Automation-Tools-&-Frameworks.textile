@@ -20,6 +20,7 @@ Project Name - Purpose
 
 9. Gauge - https://github.com/getgauge ( Lightweight Cross Platform test automation tool )
 
+10. Selenide - https://github.com/codeborne/selenide ( Framework )  http://selenide.org/
 
 -------------------
 
