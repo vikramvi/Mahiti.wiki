@@ -1,5 +1,10 @@
 Project Name - Purpose
 
+1. Serenity – https://github.com/serenity-bdd
+
+2. Selenium - https://github.com/SeleniumHQ
+
+
 1. https://github.com/vorburger/webdriver-reporting   --- REPORTING / REPORT GENERATION / LOGGING / SCREEN SHOT ETC
 
 2. https://github.com/dev9com/testng-webdriver --- ??? How is this useful ???
