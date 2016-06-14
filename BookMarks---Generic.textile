@@ -52,13 +52,11 @@ https://github.com/atinfo
 
 31. Smartphone Test Farm -  https://github.com/openstf
 
-32. Lightweight Cross Platform Test Automation Tool From Thoughtworks - https://github.com/getgauge
-
 33. Cucumber - https://github.com/cucumber-ltd
 
 34. fastlane - https://github.com/fastlane  Continuous Delivery for iOS and Android Apps
 
-35. Galen framework - https://github.com/galenframework
+
 
 
 
