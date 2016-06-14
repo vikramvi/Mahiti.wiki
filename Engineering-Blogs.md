@@ -10,3 +10,9 @@
 
 ----------------------------------------
 
+6. SalesforceIQ - https://github.com/relateiq
+
+7. Amazon Web Services Labs - https://github.com/awslabs
+
+8. cockroachdb - https://github.com/cockroachdb
+
