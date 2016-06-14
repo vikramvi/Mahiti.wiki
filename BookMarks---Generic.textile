@@ -4,8 +4,6 @@ Welcome to the BookMarks wiki!
 
 ------------------------
 
-6. Spotify - https://github.com/spotify?utf8=✓&query=web
-
 8. Cucumber - https://github.com/cucumber/cucumber 
 
 10. Curated list of awesome test automation frameworks etc.. -  https://github.com/atinfo/awesome-test-automation
@@ -33,8 +31,6 @@ https://github.com/atinfo
 20. Groupon - https://github.com/groupon
 
 -----------------------
-
-21. Google Samples - https://github.com/googlesamples
 
 24. Allure Test Report Framework - https://github.com/allure-framework
 
