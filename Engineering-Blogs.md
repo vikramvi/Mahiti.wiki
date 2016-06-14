@@ -8,11 +8,19 @@
 
 5. Google - https://github.com/googlesamples
 
-----------------------------------------
+---------------
 
 6. SalesforceIQ - https://github.com/relateiq
 
 7. Amazon Web Services Labs - https://github.com/awslabs
 
 8. cockroachdb - https://github.com/cockroachdb
+
+9. Walmart Labs - https://github.com/walmartlabs
+
+10. RightScale-Engineering https://github.com/rightscale , http://eng.rightscale.com/ – Engineering Blogs MUST Refer
+
+----------------
+
+
 
