@@ -36,8 +36,6 @@ https://github.com/atinfo
 
 21. Google Samples - https://github.com/googlesamples
 
-22. SalesforceIQ - https://github.com/relateiq
-
 24. Allure Test Report Framework - https://github.com/allure-framework
 
 -----------------------
