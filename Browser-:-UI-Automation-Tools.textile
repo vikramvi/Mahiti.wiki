@@ -12,6 +12,11 @@ Project Name - Purpose
 
 -------------------
 
+6. Mocha Test Framework for JavaScript – https://github.com/mochajs ( https://mochajs.org/ )
+
+
+
+-------------------
 
 1. https://github.com/vorburger/webdriver-reporting   --- REPORTING / REPORT GENERATION / LOGGING / SCREEN SHOT ETC
 
