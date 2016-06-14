@@ -23,8 +23,6 @@ https://github.com/atinfo
 
 13. Blazemeter - https://github.com/Blazemeter ( Load , Performance Testing )
 
-14. Browerstack - https://github.com/browserstack
-
 
 ------------------------
 
@@ -62,9 +60,7 @@ https://github.com/atinfo
 
 35. Galen framework - https://github.com/galenframework
 
------------------------
 
-36. Mocha Test Framework for JavaScript - https://github.com/mochajs ( https://mochajs.org/ )
 
 
 
