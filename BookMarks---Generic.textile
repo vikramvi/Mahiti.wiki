@@ -1,5 +1,5 @@
 
-8. Cucumber - https://github.com/cucumber/cucumber 
+
 
 10. Curated list of awesome test automation frameworks etc.. -  https://github.com/atinfo/awesome-test-automation
 https://github.com/atinfo
@@ -29,11 +29,7 @@ https://github.com/atinfo
 
 27. Hackathon Hackers - https://github.com/HackathonHackers
 
-29. Hiptest - https://github.com/hiptest
 
------------------------
-
-33. Cucumber - https://github.com/cucumber-ltd
 
 
 
