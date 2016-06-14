@@ -48,11 +48,7 @@ https://github.com/atinfo
 
 22. SalesforceIQ - https://github.com/relateiq
 
-23. Amazon Web Services Labs - https://github.com/awslabs
-
 24. Allure Test Report Framework - https://github.com/allure-framework
-
-25. CockroachDB - https://github.com/cockroachdb
 
 -----------------------
 
