@@ -18,6 +18,7 @@ Project Name - Purpose
 
 8. Galen Framework - https://github.com/galenframework
 
+9. Gauge - https://github.com/getgauge ( Lightweight Cross Platform test automation tool )
 
 
 -------------------
