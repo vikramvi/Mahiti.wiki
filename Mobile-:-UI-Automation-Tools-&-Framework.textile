@@ -11,3 +11,6 @@
 ----------
 
 6. https://github.com/glorylo/Joyride ( BDD , iOS and Android Framework )
+
+7. https://github.com/saikrishna321/AppiumTestDistribution ( Parallel , Java )
+
