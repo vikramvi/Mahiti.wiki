@@ -37,3 +37,4 @@
 
 16. https://github.com/etsy/opsweekly ( On Call Alert Classification and Reporting )  https://github.com/etsy
 
+17. https://github.com/linkedin ( https://engineering.linkedin.com/blog )
