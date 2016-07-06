@@ -7,3 +7,7 @@
 4. Handbook or Getting Started Guide - https://github.com/hy1984427/appium/blob/master/SUMMARY.md
 
 5. https://github.com/googlesamples/android-testing ( Espresso , UIAutomator - Google Tools )
+
+----------
+
+6. https://github.com/glorylo/Joyride ( BDD , iOS and Android Framework )
