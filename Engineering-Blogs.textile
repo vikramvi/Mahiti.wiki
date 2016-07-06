@@ -1,32 +1,35 @@
-1. airbnd – https://github.com/airbnb
+1. https://github.com/kilimchoi/engineering-blogs ( Curated List of Engineering Blogs )
 
-2. snapchat – https://github.com/Snapchat
+2. airbnd – https://github.com/airbnb
 
-3. spotify - https://github.com/spotify
+3. snapchat – https://github.com/Snapchat
 
-4. facebook - https://github.com/facebook
+4. spotify - https://github.com/spotify
 
-5. Google - https://github.com/googlesamples
+5. facebook - https://github.com/facebook
 
 ---------------
-6.  SalesforceIQ - https://github.com/relateiq
 
-7.  Amazon Web Services Labs - https://github.com/awslabs
+6. Google - https://github.com/googlesamples
 
-8.  cockroachdb - https://github.com/cockroachdb
+7.  SalesforceIQ - https://github.com/relateiq
 
-9.  Walmart Labs - https://github.com/walmartlabs
+8.  Amazon Web Services Labs - https://github.com/awslabs
 
-10. RightScale-Engineering https://github.com/rightscale 
-    http://eng.rightscale.com/ – Engineering Blogs MUST Refer
+9.  cockroachdb - https://github.com/cockroachdb
+
+10.  Walmart Labs - https://github.com/walmartlabs
 
 ----------------
 
-11. MojoTech – https://github.com/mojotech
+11. RightScale-Engineering https://github.com/rightscale 
+    http://eng.rightscale.com/ – Engineering Blogs MUST Refer
 
-12. Automattic - https://github.com/Automattic  https://automattic.com/work-with-us/
+12. MojoTech – https://github.com/mojotech
 
-13. https://github.com/kilimchoi/engineering-blogs ( Curated List of Engineering Blogs )
+13. Automattic - https://github.com/Automattic  https://automattic.com/work-with-us/
+
+
 
 
 
