@@ -29,7 +29,7 @@
 
 13. Automattic - https://github.com/Automattic  https://automattic.com/work-with-us/
 
-14. https://github.com/marmelab/awesome-rest ( ...collaborative list of great resources about RESTful API architecture, development ... performance etc )
+14. https://github.com/marmelab/awesome-rest ( ...collaborative list of great resources about RESTful API architecture, development ... performance etc ) https://github.com/marmelab
 
 15. https://github.com/modeset 
 
