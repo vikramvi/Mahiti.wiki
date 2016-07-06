@@ -54,5 +54,6 @@ Project Name - Purpose
 
 23. https://github.com/dmolchanenko/RedwoodHQ ( Javascript )
 
+24. https://github.com/jivesoftware/jive-selenium-pages-framework ( Java , Code to refer )
 
 
