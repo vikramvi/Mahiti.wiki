@@ -1,33 +1,24 @@
 
-
-
-10. Curated list of awesome test automation frameworks etc.. -  https://github.com/atinfo/awesome-test-automation
+1. Curated list of awesome test automation frameworks etc.. -  https://github.com/atinfo/awesome-test-automation
 https://github.com/atinfo
 
-------------------------
-
-11. API Testing - https://github.com/dareid/chakram 
+2. API Testing - https://github.com/dareid/chakram 
     http://www.ministryoftesting.com/2015/04/restful-api-testing-with-chakram/  
     RESTful API Testing with Chakram
 
-12. Resources - http://www.ministryoftesting.com/resources/
+3. Resources - http://www.ministryoftesting.com/resources/
 
-13. Blazemeter - https://github.com/Blazemeter ( Load , Performance Testing )
+4. Blazemeter - https://github.com/Blazemeter ( Multipurpose Tool - Needs to be Explored ??? )
 
+5. Selenium WebDriver in Practice - https://github.com/selenium-webdriver-in-practice
 
-------------------------
+---------------------
 
-17. Selenium WebDriver in Practice - https://github.com/selenium-webdriver-in-practice
+6. Groupon - https://github.com/groupon
 
-20. Groupon - https://github.com/groupon
+7. Allure Test Report Framework - https://github.com/allure-framework
 
------------------------
-
-24. Allure Test Report Framework - https://github.com/allure-framework
-
------------------------
-
-27. Hackathon Hackers - https://github.com/HackathonHackers
+8. Hackathon Hackers - https://github.com/HackathonHackers
 
 
 
