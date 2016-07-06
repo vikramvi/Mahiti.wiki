@@ -50,6 +50,7 @@ Project Name - Purpose
 
 21. https://github.com/marmelab/gremlins.js ( Monkey Testing for Web )
 
+22. https://github.com/dzharii/swd-recorder ( Page Recorder to generate Page Objects )
 
 
 
