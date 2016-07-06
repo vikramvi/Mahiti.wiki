@@ -20,7 +20,7 @@ https://github.com/atinfo
 
 8. Hackathon Hackers - https://github.com/HackathonHackers
 
-
+9. https://github.com/lukasz-madon/awesome-remote-job ( A curated list of awesome remote jobs and resources ... )
 
 
 
