@@ -1,15 +1,17 @@
 1. https://github.com/tourdedave/the-internet ( BEST One - Dave Haeffner )
 
-2. https://github.com/arachnidium/arachnidium-java
+2. https://github.com/tourdedave/elemental-selenium-tips ( One More - Dave Haeffner )
 
-3. https://github.com/perfectomobile/examples ( Perfecto Mobile Repository )
+3. https://github.com/arachnidium/arachnidium-java
 
-4. https://github.com/tristanmccarthy/Cucumber-JVM-Parallel ( Java , Cucumber ) 
+4. https://github.com/perfectomobile/examples ( Perfecto Mobile Repository )
 
-5. https://github.com/SeleniumWD/rspec_selenium_webdriver (  Ruby + RSpec + Selenium )
+5. https://github.com/tristanmccarthy/Cucumber-JVM-Parallel ( Java , Cucumber ) 
 
 --------------
 
-6. https://github.com/aleks2a/selenium_training ( Ruby + RSpec + Selenium + Cucumber )
+6. https://github.com/SeleniumWD/rspec_selenium_webdriver (  Ruby + RSpec + Selenium )
+
+7. https://github.com/aleks2a/selenium_training ( Ruby + RSpec + Selenium + Cucumber )
 
  
