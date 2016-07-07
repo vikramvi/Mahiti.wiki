@@ -28,6 +28,8 @@ https://github.com/atinfo
 
 11. https://github.com/bayandin/awesome-awesomeness ( VERY useful bookmarks )
 
+12. https://github.com/HackathonHackers/personal-sites ( Hackers Personal Sites )
+
 
 
 
