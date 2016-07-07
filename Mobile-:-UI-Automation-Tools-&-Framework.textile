@@ -14,3 +14,7 @@
 
 7. https://github.com/saikrishna321/AppiumTestDistribution ( Parallel , Java )
 
+8. https://beta.nativetap.io/how-it-works ( Android device farm )
+
+9. https://github.com/awslabs/aws-device-farm-sample-app-for-android ( Device Farm )
+
