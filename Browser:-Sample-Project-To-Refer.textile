@@ -20,4 +20,8 @@
 
 10. https://github.com/bbatsalenka/automation-starter-kit ( Grid + Jenkins Sample Project with Good doc )
 
+--------------
+
+11. https://github.com/carroarmato0/poc-vagrant-selenium ( Selenium Grid + Vagrant )
+
  
