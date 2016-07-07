@@ -13,3 +13,6 @@
 6. https://github.com/shankybnl/MobileAutomationFramework ( Java )
 
 7. https://github.com/vnsquall/cucumber-appium-maven ( Cucumber , Java , Android & iOS )
+
+8. https://github.com/vbanthia/appium-jenkins-demo ( Jenkins , iOS / Android , Ruby )
+
