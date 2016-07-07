@@ -16,3 +16,4 @@
 
 8. https://github.com/vbanthia/appium-jenkins-demo ( Jenkins , iOS / Android , Ruby )
 
+9. https://github.com/vbanthia/appium-docker-demo ( Docker , Simulator ) 
