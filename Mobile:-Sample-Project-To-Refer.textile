@@ -20,3 +20,7 @@
 
 10. https://github.com/SmritiTuteja/AppiumiOSAutomation ( iOS , Java )
 
+---------------
+
+11. https://github.com/sayems/java.appium ( Java ) http://sayem.org/projects/
+
