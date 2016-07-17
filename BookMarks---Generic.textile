@@ -34,6 +34,10 @@ https://github.com/atinfo
 
 14. https://github.com/maxfields2000/dockerjenkins_tutorial ( Jenkins & Docker Tutorial Series )
 
+15. https://www.quora.com/What-are-the-must-read-blogs-for-backend-engineers ( Backend Engineering Blogs )
+
+
+---------------------
 
 
 
