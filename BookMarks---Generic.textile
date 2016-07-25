@@ -41,6 +41,6 @@ https://github.com/atinfo
 
 16. https://github.com/tastejs ( A better JavaScript learning experience. Keeper of TodoMVC & PropertyCross. Eater of popsicles )
 
-
+17. http://www.appsdev.is.ed.ac.uk/blog/ ( Good articles related to latest Engineering Practices )
 
 
