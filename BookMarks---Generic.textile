@@ -44,3 +44,7 @@ https://github.com/atinfo
 17. http://www.appsdev.is.ed.ac.uk/blog/ ( Good articles related to latest Engineering Practices )
 
 18. https://services.github.com/training/ ( Learn Git through Browser )
+
+19. https://github.com/mjhea0 ( http://mherman.org/ , http://www.galvanize.com/ )
+
+
