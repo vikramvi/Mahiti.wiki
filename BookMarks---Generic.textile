@@ -47,4 +47,10 @@ https://github.com/atinfo
 
 19. https://github.com/mjhea0 ( http://mherman.org/ , http://www.galvanize.com/ )
 
+20. https://github.com/sindresorhus/awesome ( Curated list of awesome lists https://awesome.re )
+
+---------------------
+
+
+
 
