@@ -5,3 +5,9 @@
 3. https://github.com/jayzes/cucumber-api-steps ( Cucumber , Ruby )
 
 4. https://github.com/Medium/medium-api-docs ( public API for testing )  https://medium.com
+
+5. https://developmentnow.com/2015/02/05/make-your-node-js-api-bulletproof-how-to-test-with-mocha-chai-and-supertest/  
+   ( test node.js with Mocha , Chai and Supertest )
+
+----------------------
+
