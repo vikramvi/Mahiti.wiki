@@ -74,3 +74,5 @@ Project Name - Purpose
 
 31. https://github.com/nightwatchjs/nightwatch ( node.js & selenium based framework ) http://nightwatchjs.org/
 
+32. https://github.com/alibaba/f2etest ( Javascript based from Alibaba company )
+
