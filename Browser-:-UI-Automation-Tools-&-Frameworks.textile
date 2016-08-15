@@ -76,3 +76,4 @@ Project Name - Purpose
 
 32. https://github.com/alibaba/f2etest ( Javascript based from Alibaba company )
 
+33. https://github.com/Automattic/wp-e2e-tests ( Automated end-to-end tests for WordPress.com )
