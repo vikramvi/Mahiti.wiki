@@ -65,4 +65,4 @@
 
 26. Play Framework - https://github.com/playframework
 
-
+27. Sonarqube - continuous inspection - https://github.com/SonarSource ( http://www.sonarqube.org/category/blog/ )
