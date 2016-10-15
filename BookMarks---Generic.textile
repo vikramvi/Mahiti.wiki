@@ -55,3 +55,4 @@ https://github.com/atinfo
 
 22. https://github.com/rethinkdb ( Open Source Projects - DB , backend )
 
+23. https://github.com/web-pal ( full-stack web application development )
