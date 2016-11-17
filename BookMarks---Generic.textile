@@ -56,3 +56,6 @@ https://github.com/atinfo
 22. https://github.com/rethinkdb ( Open Source Projects - DB , backend )
 
 23. https://github.com/web-pal ( full-stack web application development )
+
+24. https://github.com/wireapp ( Wire Swiss GmBH - Wire open source secure messenger )
+
