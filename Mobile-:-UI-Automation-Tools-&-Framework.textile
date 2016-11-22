@@ -30,3 +30,6 @@
 
 14. https://github.com/testobject  ( TestObject )
 
+15. https://github.com/vbanthia/appium-docker-demo ( real devices inside docker container )
+
+
