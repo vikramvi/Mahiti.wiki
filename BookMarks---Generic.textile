@@ -63,4 +63,8 @@ https://github.com/atinfo
 
 ---------------------
 
+26. https://github.com/Developer-Y/cs-video-courses ( List of Computer Science courses with video lectures. )
+    https://github.com/Developer-Y/Scalable-Software-Architecture
+
+27.   
 
