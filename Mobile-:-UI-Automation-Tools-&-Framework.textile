@@ -32,4 +32,8 @@
 
 15. https://github.com/vbanthia/appium-docker-demo ( real devices inside docker container )
 
+---------
+
+16. https://github.com/Jonahss/AppiumRepl ( Appium REPL )
+
 
