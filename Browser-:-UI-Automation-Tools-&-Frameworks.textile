@@ -80,4 +80,8 @@ Project Name - Purpose
 
 34. https://github.com/TestArmada ( http://testarmada.github.io/ Walmart Labs E2E Testing )
 
+35. https://github.com/admc/wd#repl ( A node.js client for webdriver/selenium 2 - REPL for Browser )
+
+-------------------
+
 
