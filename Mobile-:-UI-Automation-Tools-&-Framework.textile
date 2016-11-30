@@ -36,4 +36,6 @@
 
 16. https://github.com/Jonahss/AppiumRepl ( Appium REPL )
 
+17. https://github.com/mykola-mokhnach/Appium-iOS-Inspector ( Appium iOS Inspector )
+
 
