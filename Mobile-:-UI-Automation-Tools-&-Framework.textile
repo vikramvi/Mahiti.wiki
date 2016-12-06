@@ -39,3 +39,7 @@
 17. https://github.com/mykola-mokhnach/Appium-iOS-Inspector ( Appium iOS Inspector )
 
 18. https://github.com/SrinivasanTarget/awesome-appium ( A curated list of delightful Appium resources. )
+
+19. https://github.com/plu/pxctest ( Execute tests in parallel on multiple iOS Simulators )
+
+
