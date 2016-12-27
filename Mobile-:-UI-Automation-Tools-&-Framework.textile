@@ -42,4 +42,6 @@
 
 19. https://github.com/plu/pxctest ( Execute tests in parallel on multiple iOS Simulators )
 
+20. https://github.com/cerberustesting/cerberus-source ( Automated testing framework. http://www.cerberus-testing.org )
+
 
