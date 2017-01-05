@@ -13,3 +13,8 @@
 ---------------------------------------------
 
 6. https://blog.engineyard.com/2009/15-expert-tips-for-using-cucumber ( 15 Expert Tips for Using Cucumber )
+
+7. https://github.com/rmpestano/cukedoctor ( BDD living documentation using Cucumber and Asciidoctor http://rmpestano.github.io/cukedoctor/ )
+
+8. https://github.com/burtlo/yard-cucumber ( YARD extension that adds Cucumber Features, Tags, and Step Definitions )
+
