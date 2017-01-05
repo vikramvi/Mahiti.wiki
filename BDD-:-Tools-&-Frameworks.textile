@@ -18,3 +18,7 @@
 
 8. https://github.com/burtlo/yard-cucumber ( YARD extension that adds Cucumber Features, Tags, and Step Definitions )
 
+9. https://github.com/picklesdoc/pickles ( The open source living documentation generator http://www.picklesdoc.com/ )
+
+
+
