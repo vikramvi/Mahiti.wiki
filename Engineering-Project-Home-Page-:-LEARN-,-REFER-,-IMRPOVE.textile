@@ -89,3 +89,4 @@
 
 26. Dynatrace - https://github.com/Dynatrace
 
+27. Intuit - https://github.com/intuit ( Various QA open source tools )
