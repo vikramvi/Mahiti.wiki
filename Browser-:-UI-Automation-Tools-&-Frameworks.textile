@@ -92,4 +92,8 @@ Project Name - Purpose
 
 39. https://github.com/continuumsecurity/bdd-security ( BDD Automated Security Tests for Web Applications )
 
+40. https://github.com/qmetry/qaf ( QMetry Automation Framework for web, mobileweb, mobile native and rest web-service )
+
+-------------------
+
 
