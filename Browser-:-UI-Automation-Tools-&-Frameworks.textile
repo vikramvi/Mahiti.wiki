@@ -97,3 +97,5 @@ Project Name - Purpose
 -------------------
 
 41. https://github.com/Cognifide/bobcat
+
+42. https://github.com/Cognifide/aet ( Automated Exploratory Testing )
