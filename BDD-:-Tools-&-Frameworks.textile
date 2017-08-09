@@ -20,5 +20,8 @@
 
 9. https://github.com/picklesdoc/pickles ( The open source living documentation generator http://www.picklesdoc.com/ )
 
+10. https://github.com/gfk-ba/senbot ( Cucumber / Selenium framework in Java )
+
+---------------------------------------------
 
 
