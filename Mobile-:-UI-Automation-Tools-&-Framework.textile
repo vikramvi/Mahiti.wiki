@@ -54,4 +54,6 @@
 23.1  https://github.com/testvagrant/optimusTemplate/issues/2
 23.2  https://github.com/testvagrant/
 
+24. https://github.com/wix/detox ( Gray Box E2E Tests and Automation Library for Mobile Apps )
+
 
