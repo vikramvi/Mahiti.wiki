@@ -112,3 +112,6 @@
 ----------------
 
 36. https://www.wix.engineering/ ( https://github.com/wix )
+
+37. https://github.com/home-assistant ( Open Source Home Automation Platform )
+
