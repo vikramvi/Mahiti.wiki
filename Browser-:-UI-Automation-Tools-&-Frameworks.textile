@@ -21,6 +21,8 @@ Project Name - Purpose
 9. Gauge - https://github.com/getgauge ( Lightweight Cross Platform test automation tool )
 
 10. Selenide - https://github.com/codeborne/selenide ( Framework )  http://selenide.org/
+    https://www.youtube.com/watch?v=Q7fqTLOr2YE 
+    ( Selenide & KISS-Driven-Development – UI Test Automation Made Simple - Alexei Vinogradov )
 
 -------------------
 
