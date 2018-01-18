@@ -115,3 +115,5 @@
 
 37. https://github.com/home-assistant ( Open Source Home Automation Platform )
 
+38. https://github.com/HappyFunCorp ( A seed for planting new apps. http://seed.happyfuncorp.com )
+
