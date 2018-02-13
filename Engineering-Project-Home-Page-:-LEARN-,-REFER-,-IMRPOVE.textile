@@ -117,3 +117,5 @@
 
 38. https://github.com/HappyFunCorp ( A seed for planting new apps. http://seed.happyfuncorp.com )
 
+39. https://github.com/futurice ( Check out our featured Open Source projects at http://futurice.github.io/ )
+
