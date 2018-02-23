@@ -101,3 +101,6 @@ Project Name - Purpose
 41. https://github.com/Cognifide/bobcat
 
 42. https://github.com/Cognifide/aet ( Automated Exploratory Testing )
+
+43. https://github.com/DevExpress/testcafe ( A Node.js tool to automate end-to-end web testing )
+
