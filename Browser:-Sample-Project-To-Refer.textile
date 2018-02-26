@@ -41,6 +41,7 @@
 
     https://github.com/Kurento/kurento-java/tree/master/kurento-integration-tests
 
+18. https://github.com/Wikia/selenium-tests ( This repository contains Selenium tests for the Wikia App )
 
 
 
