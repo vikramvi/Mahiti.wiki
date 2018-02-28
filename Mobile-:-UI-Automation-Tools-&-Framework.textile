@@ -56,4 +56,6 @@
 
 24. https://github.com/wix/detox ( Gray Box E2E Tests and Automation Library for Mobile Apps )
 
+25. https://github.com/mosclofri/cucumber-ui-automation-framework ( Easy to use Appium & Selenium Framework with Cucumber )
 
+---------
