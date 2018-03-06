@@ -1,6 +1,6 @@
 1. https://github.com/kilimchoi/engineering-blogs ( Curated List of Engineering Blogs )
 
-2. airbnd – https://github.com/airbnb
+2. airbnb – https://github.com/airbnb
 
 3. snapchat – https://github.com/Snapchat
 
@@ -125,4 +125,4 @@
 
 41. https://github.com/vuejs/vue ( A progressive, incrementally-adoptable JavaScript framework for building UI on the web )
 
-
+42. https://github.com/h2oai ( Fast Scalable Machine Learning For Smarter Applications )
