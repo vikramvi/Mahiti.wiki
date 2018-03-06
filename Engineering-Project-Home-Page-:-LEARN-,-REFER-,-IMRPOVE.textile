@@ -126,3 +126,5 @@
 41. https://github.com/vuejs/vue ( A progressive, incrementally-adoptable JavaScript framework for building UI on the web )
 
 42. https://github.com/h2oai ( Fast Scalable Machine Learning For Smarter Applications )
+
+43. https://github.com/ionic-team/ionic ( Build amazing native & progressive web apps with open web technologies )
