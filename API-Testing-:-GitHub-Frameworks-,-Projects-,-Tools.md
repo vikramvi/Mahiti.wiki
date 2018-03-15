@@ -13,4 +13,5 @@
 
 6. https://github.com/gauravkarvir/cucumber_testng_java ( BDD Cucumber Appium Rest-Assured Test Automation Framework )
 
+7. https://github.com/christophd/citrus ( Framework for automated integration tests with focus on messaging integration )
 
