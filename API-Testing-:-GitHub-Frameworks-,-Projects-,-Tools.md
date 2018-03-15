@@ -15,3 +15,5 @@
 
 7. https://github.com/christophd/citrus ( Framework for automated integration tests with focus on messaging integration ) http://www.citrusframework.org/
 
+8. https://github.com/intuit/karate ( Web-Services Testing Made Simple )
+
