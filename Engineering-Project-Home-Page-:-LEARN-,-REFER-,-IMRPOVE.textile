@@ -131,3 +131,8 @@
 
 44. https://github.com/awesomedata/awesome-public-datasets ( A topic-centric list of high-quality open datasets in public domains )
 
+45. https://github.com/lyft
+
+----------------
+
+46. https://github.com/teslamotors
