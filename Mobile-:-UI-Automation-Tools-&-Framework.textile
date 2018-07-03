@@ -59,3 +59,6 @@
 25. https://github.com/mosclofri/cucumber-ui-automation-framework ( Easy to use Appium & Selenium Framework with Cucumber )
 
 ---------
+
+26. https://github.com/macacajs/NoSmoke ( A cross platform UI crawler which scans view trees then generate and execute UI test cases )
+
