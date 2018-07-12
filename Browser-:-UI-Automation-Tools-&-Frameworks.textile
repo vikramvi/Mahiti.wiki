@@ -105,3 +105,9 @@ Project Name - Purpose
 43. https://github.com/DevExpress/testcafe ( A Node.js tool to automate end-to-end web testing )
 
 44. https://github.com/macacajs/NoSmoke ( A cross platform UI crawler which scans view trees then generate and execute UI test cases )
+
+45. https://github.com/geb/geb ( Very Groovy Browser Automation http://www.gebish.org )
+
+-------------------
+
+
