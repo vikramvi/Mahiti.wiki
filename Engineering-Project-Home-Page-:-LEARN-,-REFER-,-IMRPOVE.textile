@@ -142,3 +142,9 @@
 48. https://github.com/flutter ( Flutter makes it easy and fast to build beautiful mobile apps )
 
 49. https://github.com/instacart ( Instacart  - Same-day Grocery Delivery )
+
+50. https://github.com/ramitsurana/awesome-kubernetes ( A curated list for awesome kubernetes sources )
+
+----------------
+
+
