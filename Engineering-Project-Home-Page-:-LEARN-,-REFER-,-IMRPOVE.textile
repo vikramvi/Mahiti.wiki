@@ -148,3 +148,5 @@
 ----------------
 
 51. https://github.com/thepracticaldev ( https://dev.to/about - Where programmers share ideas and help each other grow. )
+
+52. https://github.com/parse-community ( The Complete Application Stack )
