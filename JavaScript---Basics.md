@@ -1,3 +1,5 @@
 1. [Clean Code](https://github.com/ryanmcdermott/clean-code-javascript#error-handling)
 
 2. [Code Review Tips](https://github.com/ryanmcdermott/code-review-tips)
+
+3. [Algorithms and data structures implemented in JavaScript with explanations and links to further readings](https://github.com/trekhleb/javascript-algorithms)
