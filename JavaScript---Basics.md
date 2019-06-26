@@ -5,3 +5,5 @@
 3. [Algorithms and data structures implemented in JavaScript with explanations and links to further readings](https://github.com/trekhleb/javascript-algorithms)
 
 4. [Learn the MERN Stack - Full Tutorial (MongoDB, Express, React, Node.js)](https://github.com/beaucarnes/mern-exercise-tracker-mongodb)
+
+5. [Modern JavaScript Tutorial](https://github.com/javascript-tutorial/en.javascript.info)
