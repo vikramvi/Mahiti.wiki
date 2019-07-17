@@ -4,5 +4,6 @@
 
 3. [A demo for progressive web application with features like offline, push notifications, background sync etc](https://github.com/gokulkrishh/demo-progressive-web-app)
 
+-------------------
 
 4. [HNPWA - Hacker News readers as Progressive Web Apps](https://github.com/tastejs/hacker-news-pwas)
