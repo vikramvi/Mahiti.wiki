@@ -1,3 +1,5 @@
 1. [Awesome list of progressive web apps!](https://github.com/hemanth/awesome-pwa)
 
 2. [Easily share code between projects with your team.](https://github.com/teambit/bit)
+
+3. [A demo for progressive web application with features like offline, push notifications, background sync etc](https://github.com/gokulkrishh/demo-progressive-web-app)
