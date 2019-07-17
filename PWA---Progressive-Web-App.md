@@ -7,3 +7,5 @@
 -------------------
 
 4. [HNPWA - Hacker News readers as Progressive Web Apps](https://github.com/tastejs/hacker-news-pwas)
+
+5. [A collection of awesome resources for building progressive web apps](https://github.com/TalAter/awesome-progressive-web-apps)
