@@ -11,3 +11,6 @@
 5. [Modern JavaScript Tutorial](https://github.com/javascript-tutorial/en.javascript.info)
 
 6. [A better JavaScript learning experience. Keeper of TodoMVC & PropertyCross](https://github.com/tastejs)
+
+7. [Collection of some of my cool JS Projects -> https://souravinsights.github.io/MyJSHacks/](https://github.com/SouravInsights/MyJSHacks)
+
