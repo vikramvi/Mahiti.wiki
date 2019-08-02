@@ -6,4 +6,8 @@
 
 4. [Learn the MERN Stack - Full Tutorial (MongoDB, Express, React, Node.js)](https://github.com/beaucarnes/mern-exercise-tracker-mongodb)
 
+------
+
 5. [Modern JavaScript Tutorial](https://github.com/javascript-tutorial/en.javascript.info)
+
+6. [A better JavaScript learning experience. Keeper of TodoMVC & PropertyCross](https://github.com/tastejs)
