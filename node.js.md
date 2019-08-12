@@ -1,0 +1,1 @@
+*  [LoopBack makes it easy to build modern applications that require complex integrations. http://loopback.io](https://github.com/strongloop/loopback)
