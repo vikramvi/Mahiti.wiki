@@ -14,3 +14,5 @@
 
 7. [Collection of some of my cool JS Projects -> https://souravinsights.github.io/MyJSHacks/](https://github.com/SouravInsights/MyJSHacks)
 
+8. [You-Dont-Know-JS Book Series](https://github.com/getify/You-Dont-Know-JS)
+
