@@ -5,3 +5,7 @@
 3. [10 node frameworks to use in 2019](https://scotch.io/bar-talk/10-node-frameworks-to-use-in-2019)
 
 4. [A simple demo app using node and mongodb for beginners https://nodejs-express-demo.herokuapp…](https://github.com/madhums/node-express-mongoose-demo)
+
+--------------------
+
+5. [The largest Node.js best practices list (July 2019) https://twitter.com/nodepractices/](https://github.com/goldbergyoni/nodebestpractices)
