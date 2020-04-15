@@ -8,7 +8,7 @@
   * [react.js](https://github.com/vikramvi/Mahiti/wiki/reactjs)
   * [FSD](https://github.com/vikramvi/Mahiti/wiki/Full-Stack-Developer-Resources)  
 * **Testing**
-  * [BDD](https://github.com/vikramvi/Mahiti/wiki/BDD-:-Tools-&-Frameworks)
+  * [BDD](https://github.com/vikramvi/Mahiti/wiki/Testing-:-BDD--Tools-&-Frameworks)
   * Browser
     * [UI Automation Tools & Frameworks](https://github.com/vikramvi/Mahiti/wiki/Testing-:-Browser--UI-Automation-Tools-&-Frameworks)
     * [Sample Projects](https://github.com/vikramvi/Mahiti/wiki/Testing-:-Browser--Sample-Project-To-Refer)
