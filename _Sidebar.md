@@ -17,7 +17,7 @@
     * [Sample Projects](https://github.com/vikramvi/Mahiti/wiki/Testing-:-Mobile-Sample-Project-To-Refer-(-Native-App-Automation-with-Appium-))
   * [API Testing](https://github.com/vikramvi/Mahiti/wiki/Testing-:-API-Testing--GitHub-Frameworks-,-Projects-,-Tools)  
   * Unit Testing
-    * [Android](https://github.com/vikramvi/Mahiti/wiki/Android-Unit-Testing-----Projects)
-    * [iOS](https://github.com/vikramvi/Mahiti/wiki/iOS-Unit-Testing---Projects)
+    * [Android](https://github.com/vikramvi/Mahiti/wiki/Testing-:-Android-Unit-Testing-----Projects)
+    * [iOS](https://github.com/vikramvi/Mahiti/wiki/Testing-:-iOS-Unit-Testing---Projects)
   * [Load Testing](https://github.com/vikramvi/Mahiti/wiki/Testing-:-Load-Testing-Tools)
 
