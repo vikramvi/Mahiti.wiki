@@ -3,10 +3,10 @@
 * **Development**
   * [FSD](https://github.com/vikramvi/Mahiti/wiki/Dev-:-Full-Stack-Developer-Resources)
   * [JavaScript Basics](https://github.com/vikramvi/Mahiti/wiki/Dev-:-JavaScript---Basics)
+  * [node.js](https://github.com/vikramvi/Mahiti/wiki/Dev-:-node.js)
+  * [react.js](https://github.com/vikramvi/Mahiti/wiki/Dev-:-reactjs)
   * [React Native](https://github.com/vikramvi/Mahiti/wiki/Dev-:-JavaScript---React-Native)
   * [PWA](https://github.com/vikramvi/Mahiti/wiki/Dev-:-PWA---Progressive-Web-App) 
-  * [node.js](https://github.com/vikramvi/Mahiti/wiki/Dev-:-node.js)
-  * [react.js](https://github.com/vikramvi/Mahiti/wiki/Dev-:-reactjs)    
 * **Testing**
   * [BDD](https://github.com/vikramvi/Mahiti/wiki/Testing-:-BDD--Tools-&-Frameworks)
   * Browser UI Automation
