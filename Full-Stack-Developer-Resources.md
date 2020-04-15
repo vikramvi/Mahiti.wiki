@@ -1,1 +1,2 @@
 1.  [Learning Resource Roadmap - Front-End Development](https://github.com/devcenter-square/Learning-Resource-Path-Front-End)
+2.  [Roadmap to becoming a web developer in 2020 https://roadmap.sh](https://github.com/kamranahmedse/developer-roadmap)
