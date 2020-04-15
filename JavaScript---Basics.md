@@ -16,3 +16,5 @@
 
 8. [You-Dont-Know-JS Book Series](https://github.com/getify/You-Dont-Know-JS)
 
+9. [Awesome list of resources on Web Development.](https://github.com/lauragift21/awesome-learning-resources)
+
