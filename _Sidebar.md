@@ -13,7 +13,7 @@
     * [UI Automation Tools & Frameworks](https://github.com/vikramvi/Mahiti/wiki/Testing-:-Browser--UI-Automation-Tools-&-Frameworks)
     * [Sample Projects](https://github.com/vikramvi/Mahiti/wiki/Browser:-Sample-Project-To-Refer)
   * Mobile
-    * [UI Automation Tools & Frameworks](https://github.com/vikramvi/Mahiti/wiki/Browser-:-UI-Automation-Tools-&-Frameworks)
+    * [UI Automation Tools & Frameworks](https://github.com/vikramvi/Mahiti/wiki/Testing-:-Mobile-UI-Automation-Tools-&-Framework)
     * [Sample Projects](https://github.com/vikramvi/Mahiti/wiki/Mobile-:-Sample-Project-To-Refer-(-Native-App-Automation-with-Appium-))
   * [API Testing](https://github.com/vikramvi/Mahiti/wiki/API-Testing-:-GitHub-Frameworks-,-Projects-,-Tools)  
   * Unit Testing
