@@ -9,3 +9,5 @@
 --------------------
 
 5. [The largest Node.js best practices list (July 2019) https://twitter.com/nodepractices/](https://github.com/goldbergyoni/nodebestpractices)
+
+6. [Awesome list of resources on Web Development.](https://github.com/lauragift21/awesome-learning-resources)
