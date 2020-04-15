@@ -20,5 +20,5 @@
 
 9. [Awesome list of resources on Web Development.](https://github.com/lauragift21/awesome-learning-resources)
 
-10.[A set of best practices for JavaScript projects](https://github.com/elsewhencode/project-guidelines)
+10. [A set of best practices for JavaScript projects](https://github.com/elsewhencode/project-guidelines)
 
