@@ -17,3 +17,5 @@
 
 8. https://github.com/intuit/karate ( Web-Services Testing Made Simple )
 
+9. https://github.com/rest-assured/rest-assured ( Java DSL for easy testing of REST services )
+
