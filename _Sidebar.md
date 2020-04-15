@@ -19,5 +19,5 @@
   * [PWA](https://github.com/vikramvi/Mahiti/wiki/PWA---Progressive-Web-App) 
   * [node.js](https://github.com/vikramvi/Mahiti/wiki/node.js)
   * [react.js](https://github.com/vikramvi/Mahiti/wiki/reactjs)
-  * [Full Stack Developer](https://github.com/vikramvi/Mahiti/wiki/Full-Stack-Developer-Resources)  
+  * [FSD](https://github.com/vikramvi/Mahiti/wiki/Full-Stack-Developer-Resources)  
 
