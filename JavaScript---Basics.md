@@ -16,5 +16,9 @@
 
 8. [You-Dont-Know-JS Book Series](https://github.com/getify/You-Dont-Know-JS)
 
+------
+
 9. [Awesome list of resources on Web Development.](https://github.com/lauragift21/awesome-learning-resources)
+
+10.[A set of best practices for JavaScript projects](https://github.com/elsewhencode/project-guidelines)
 
