@@ -11,7 +11,7 @@
   * [BDD](https://github.com/vikramvi/Mahiti/wiki/BDD-:-Tools-&-Frameworks)
   * Browser
     * [UI Automation Tools & Frameworks](https://github.com/vikramvi/Mahiti/wiki/Testing-:-Browser--UI-Automation-Tools-&-Frameworks)
-    * [Sample Projects](https://github.com/vikramvi/Mahiti/wiki/Browser:-Sample-Project-To-Refer)
+    * [Sample Projects](https://github.com/vikramvi/Mahiti/wiki/Testing-:-Browser--Sample-Project-To-Refer)
   * Mobile
     * [UI Automation Tools & Frameworks](https://github.com/vikramvi/Mahiti/wiki/Testing-:-Mobile-UI-Automation-Tools-&-Framework)
     * [Sample Projects](https://github.com/vikramvi/Mahiti/wiki/Testing-:-Mobile-Sample-Project-To-Refer-(-Native-App-Automation-with-Appium-))
