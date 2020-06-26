@@ -28,5 +28,5 @@
 
 ------
 
-13. [WTF JS A list of funny and tricky JavaScript examples](https://github.com/denysdovhan/wtfjs)
+13. [WTFJS - A list of funny and tricky JavaScript examples](https://github.com/denysdovhan/wtfjs)
 
