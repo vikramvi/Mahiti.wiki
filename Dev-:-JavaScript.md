@@ -22,3 +22,5 @@
 
 10. [A set of best practices for JavaScript projects](https://github.com/elsewhencode/project-guidelines)
 
+11. [Clean Code concepts adapted for JavaScript](https://github.com/ryanmcdermott/clean-code-javascript)
+
