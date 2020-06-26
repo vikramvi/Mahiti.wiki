@@ -2,7 +2,7 @@
 * [Bookmarks For Review TBD](https://github.com/vikramvi/Mahiti/wiki/BookMarks---Generic)
 * **Development**
   * [FSD](https://github.com/vikramvi/Mahiti/wiki/Dev-:-Full-Stack-Developer-Resources)
-  * [JavaScript](https://github.com/vikramvi/Mahiti/wiki/Dev-:-JavaScript---Basics)
+  * [JavaScript](https://github.com/vikramvi/Mahiti/wiki/Dev-:-JavaScript)
   * [node.js](https://github.com/vikramvi/Mahiti/wiki/Dev-:-node.js)
   * [react.js](https://github.com/vikramvi/Mahiti/wiki/Dev-:-reactjs)
   * [React Native](https://github.com/vikramvi/Mahiti/wiki/Dev-:-JavaScript---React-Native)
