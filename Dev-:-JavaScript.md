@@ -26,3 +26,7 @@
 
 12. [A long list of (advanced) JavaScript questions, and their explanations](https://github.com/lydiahallie/javascript-questions)
 
+------
+
+13. [WTF JS A list of funny and tricky JavaScript examples](https://github.com/denysdovhan/wtfjs)
+
