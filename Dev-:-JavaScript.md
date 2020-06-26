@@ -30,3 +30,5 @@
 
 13. [WTFJS - A list of funny and tricky JavaScript examples](https://github.com/denysdovhan/wtfjs)
 
+14. [This repository contains content which will be helpful in your journey as a front-end Web Developer](https://github.com/RitikPatni/Front-End-Web-Development-Resources)
+
